@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'http://localhost:5000/api/tasks/';
+const API_URL = 'https://task-back-k1rj.onrender.com/api/tasks/';
 
 // Get user tasks
 const getTasks = async (token) => {
